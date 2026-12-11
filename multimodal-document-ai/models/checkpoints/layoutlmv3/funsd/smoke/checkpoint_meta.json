@@ -1,0 +1,36 @@
+{
+  "epoch": 1,
+  "val_macro_f1": 0.0108,
+  "dataset": "funsd",
+  "num_labels": 7,
+  "checkpoint_source": "microsoft/layoutlmv3-base",
+  "labels": [
+    "O",
+    "B-HEADER",
+    "I-HEADER",
+    "B-QUESTION",
+    "I-QUESTION",
+    "B-ANSWER",
+    "I-ANSWER"
+  ],
+  "label2id": {
+    "O": 0,
+    "B-HEADER": 1,
+    "I-HEADER": 2,
+    "B-QUESTION": 3,
+    "I-QUESTION": 4,
+    "B-ANSWER": 5,
+    "I-ANSWER": 6
+  },
+  "id2label": {
+    "0": "O",
+    "1": "B-HEADER",
+    "2": "I-HEADER",
+    "3": "B-QUESTION",
+    "4": "I-QUESTION",
+    "5": "B-ANSWER",
+    "6": "I-ANSWER"
+  },
+  "stage": "smoke",
+  "train_loss": 2.0769263058900833
+}

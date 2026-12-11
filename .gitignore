@@ -21,8 +21,11 @@ multimodal-document-ai/.pytest_cache/
 .DS_Store
 *.log
 
-# Heavy Data & Model Weights (>50MB / GitHub limits)
-*.safetensors
+# Unrelated OTA build artifacts
+20260625_R1.00-*/
+build.sh
+
+# Heavy Data & Non-LFS Model Weights
 *.pt
 *.bin
 *.onnx
@@ -31,16 +34,12 @@ multimodal-document-ai/.pytest_cache/
 *.tar.gz
 *.zip
 
-# Checkpoint weights and raw data
-multimodal-document-ai/models/checkpoints/**/*.safetensors
-multimodal-document-ai/models/checkpoints/**/*.bin
-multimodal-document-ai/models/checkpoints/**/*.pt
-multimodal-document-ai/processed_data/sroie/images/
-multimodal-document-ai/processed_data/funsd/images/
-multimodal-document-ai/processed_data/cord/images/
+# Raw / processed datasets and runtime databases
+multimodal-document-ai/processed_data/
 multimodal-document-ai/data/
 
 # Local databases
 *.db
 *.sqlite
 *.sqlite3
+

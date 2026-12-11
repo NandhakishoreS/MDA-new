@@ -13,17 +13,15 @@ __pycache__/
 *.so
 .pytest_cache/
 
-# Data & Heavy Artifacts (do not commit raw heavy datasets or weights)
+# Data & Heavy Artifacts (do not commit raw heavy datasets)
 raw_data/
 processed_data/
-models/checkpoints/
 *.parquet
 *.tar.gz
 *.zip
 *.pt
 *.bin
 *.onnx
-*.safetensors
 *.pth
 *.db
 *.sqlite

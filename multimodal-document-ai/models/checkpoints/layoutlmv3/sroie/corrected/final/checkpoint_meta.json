@@ -1,0 +1,393 @@
+{
+  "epoch": 10,
+  "val_macro_f1": 0.908,
+  "dataset": "sroie",
+  "num_labels": 9,
+  "checkpoint_source": "microsoft/layoutlmv3-base",
+  "labels": [
+    "O",
+    "B-COMPANY",
+    "I-COMPANY",
+    "B-DATE",
+    "I-DATE",
+    "B-ADDRESS",
+    "I-ADDRESS",
+    "B-TOTAL",
+    "I-TOTAL"
+  ],
+  "label2id": {
+    "O": 0,
+    "B-COMPANY": 1,
+    "I-COMPANY": 2,
+    "B-DATE": 3,
+    "I-DATE": 4,
+    "B-ADDRESS": 5,
+    "I-ADDRESS": 6,
+    "B-TOTAL": 7,
+    "I-TOTAL": 8
+  },
+  "id2label": {
+    "0": "O",
+    "1": "B-COMPANY",
+    "2": "I-COMPANY",
+    "3": "B-DATE",
+    "4": "I-DATE",
+    "5": "B-ADDRESS",
+    "6": "I-ADDRESS",
+    "7": "B-TOTAL",
+    "8": "I-TOTAL"
+  },
+  "stage": "final",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.573977,
+      "val_loss": 0.08586,
+      "val_precision": 0.7492,
+      "val_recall": 0.6297,
+      "val_macro_f1": 0.5946,
+      "val_micro_f1": 0.6843,
+      "per_entity": {
+        "ADDRESS": {
+          "precision": 0.69,
+          "recall": 0.7419,
+          "f1": 0.715,
+          "support": 93
+        },
+        "COMPANY": {
+          "precision": 0.7037,
+          "recall": 0.8172,
+          "f1": 0.7562,
+          "support": 93
+        },
+        "DATE": {
+          "precision": 0.8544,
+          "recall": 0.967,
+          "f1": 0.9072,
+          "support": 91
+        },
+        "TOTAL": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 93
+        }
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.083319,
+      "val_loss": 0.059304,
+      "val_precision": 0.823,
+      "val_recall": 0.6784,
+      "val_macro_f1": 0.6525,
+      "val_micro_f1": 0.7437,
+      "per_entity": {
+        "ADDRESS": {
+          "precision": 0.7835,
+          "recall": 0.8172,
+          "f1": 0.8,
+          "support": 93
+        },
+        "COMPANY": {
+          "precision": 0.7706,
+          "recall": 0.9032,
+          "f1": 0.8317,
+          "support": 93
+        },
+        "DATE": {
+          "precision": 0.9278,
+          "recall": 0.989,
+          "f1": 0.9574,
+          "support": 91
+        },
+        "TOTAL": {
+          "precision": 0.5,
+          "recall": 0.0108,
+          "f1": 0.0211,
+          "support": 93
+        }
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.054862,
+      "val_loss": 0.038416,
+      "val_precision": 0.856,
+      "val_recall": 0.8351,
+      "val_macro_f1": 0.8419,
+      "val_micro_f1": 0.8454,
+      "per_entity": {
+        "ADDRESS": {
+          "precision": 0.7634,
+          "recall": 0.7634,
+          "f1": 0.7634,
+          "support": 93
+        },
+        "COMPANY": {
+          "precision": 0.9082,
+          "recall": 0.957,
+          "f1": 0.9319,
+          "support": 93
+        },
+        "DATE": {
+          "precision": 0.9677,
+          "recall": 0.989,
+          "f1": 0.9783,
+          "support": 91
+        },
+        "TOTAL": {
+          "precision": 0.7662,
+          "recall": 0.6344,
+          "f1": 0.6941,
+          "support": 93
+        }
+      }
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.035474,
+      "val_loss": 0.032223,
+      "val_precision": 0.9068,
+      "val_recall": 0.8676,
+      "val_macro_f1": 0.8822,
+      "val_micro_f1": 0.8867,
+      "per_entity": {
+        "ADDRESS": {
+          "precision": 0.8211,
+          "recall": 0.8387,
+          "f1": 0.8298,
+          "support": 93
+        },
+        "COMPANY": {
+          "precision": 0.9583,
+          "recall": 0.9892,
+          "f1": 0.9735,
+          "support": 93
+        },
+        "DATE": {
+          "precision": 0.9785,
+          "recall": 1.0,
+          "f1": 0.9891,
+          "support": 91
+        },
+        "TOTAL": {
+          "precision": 0.8571,
+          "recall": 0.6452,
+          "f1": 0.7362,
+          "support": 93
+        }
+      }
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.025545,
+      "val_loss": 0.030776,
+      "val_precision": 0.8949,
+      "val_recall": 0.8973,
+      "val_macro_f1": 0.8948,
+      "val_micro_f1": 0.8961,
+      "per_entity": {
+        "ADDRESS": {
+          "precision": 0.8723,
+          "recall": 0.8817,
+          "f1": 0.877,
+          "support": 93
+        },
+        "COMPANY": {
+          "precision": 0.9485,
+          "recall": 0.9892,
+          "f1": 0.9684,
+          "support": 93
+        },
+        "DATE": {
+          "precision": 0.9785,
+          "recall": 1.0,
+          "f1": 0.9891,
+          "support": 91
+        },
+        "TOTAL": {
+          "precision": 0.7701,
+          "recall": 0.7204,
+          "f1": 0.7444,
+          "support": 93
+        }
+      }
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.016928,
+      "val_loss": 0.032604,
+      "val_precision": 0.8904,
+      "val_recall": 0.9,
+      "val_macro_f1": 0.8951,
+      "val_micro_f1": 0.8952,
+      "per_entity": {
+        "ADDRESS": {
+          "precision": 0.8211,
+          "recall": 0.8387,
+          "f1": 0.8298,
+          "support": 93
+        },
+        "COMPANY": {
+          "precision": 0.9579,
+          "recall": 0.9785,
+          "f1": 0.9681,
+          "support": 93
+        },
+        "DATE": {
+          "precision": 0.9785,
+          "recall": 1.0,
+          "f1": 0.9891,
+          "support": 91
+        },
+        "TOTAL": {
+          "precision": 0.8022,
+          "recall": 0.7849,
+          "f1": 0.7935,
+          "support": 93
+        }
+      }
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.01213,
+      "val_loss": 0.036408,
+      "val_precision": 0.9079,
+      "val_recall": 0.9054,
+      "val_macro_f1": 0.9059,
+      "val_micro_f1": 0.9066,
+      "per_entity": {
+        "ADDRESS": {
+          "precision": 0.8495,
+          "recall": 0.8495,
+          "f1": 0.8495,
+          "support": 93
+        },
+        "COMPANY": {
+          "precision": 0.9479,
+          "recall": 0.9785,
+          "f1": 0.963,
+          "support": 93
+        },
+        "DATE": {
+          "precision": 0.9785,
+          "recall": 1.0,
+          "f1": 0.9891,
+          "support": 91
+        },
+        "TOTAL": {
+          "precision": 0.8506,
+          "recall": 0.7957,
+          "f1": 0.8222,
+          "support": 93
+        }
+      }
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.008819,
+      "val_loss": 0.036533,
+      "val_precision": 0.8924,
+      "val_recall": 0.9189,
+      "val_macro_f1": 0.9062,
+      "val_micro_f1": 0.9055,
+      "per_entity": {
+        "ADDRESS": {
+          "precision": 0.8617,
+          "recall": 0.871,
+          "f1": 0.8663,
+          "support": 93
+        },
+        "COMPANY": {
+          "precision": 0.9479,
+          "recall": 0.9785,
+          "f1": 0.963,
+          "support": 93
+        },
+        "DATE": {
+          "precision": 0.9785,
+          "recall": 1.0,
+          "f1": 0.9891,
+          "support": 91
+        },
+        "TOTAL": {
+          "precision": 0.7857,
+          "recall": 0.828,
+          "f1": 0.8063,
+          "support": 93
+        }
+      }
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.006243,
+      "val_loss": 0.037252,
+      "val_precision": 0.9016,
+      "val_recall": 0.9162,
+      "val_macro_f1": 0.909,
+      "val_micro_f1": 0.9088,
+      "per_entity": {
+        "ADDRESS": {
+          "precision": 0.8925,
+          "recall": 0.8925,
+          "f1": 0.8925,
+          "support": 93
+        },
+        "COMPANY": {
+          "precision": 0.9375,
+          "recall": 0.9677,
+          "f1": 0.9524,
+          "support": 93
+        },
+        "DATE": {
+          "precision": 0.9785,
+          "recall": 1.0,
+          "f1": 0.9891,
+          "support": 91
+        },
+        "TOTAL": {
+          "precision": 0.7979,
+          "recall": 0.8065,
+          "f1": 0.8021,
+          "support": 93
+        }
+      }
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.005538,
+      "val_loss": 0.03737,
+      "val_precision": 0.8992,
+      "val_recall": 0.9162,
+      "val_macro_f1": 0.908,
+      "val_micro_f1": 0.9076,
+      "per_entity": {
+        "ADDRESS": {
+          "precision": 0.8925,
+          "recall": 0.8925,
+          "f1": 0.8925,
+          "support": 93
+        },
+        "COMPANY": {
+          "precision": 0.9375,
+          "recall": 0.9677,
+          "f1": 0.9524,
+          "support": 93
+        },
+        "DATE": {
+          "precision": 0.9785,
+          "recall": 1.0,
+          "f1": 0.9891,
+          "support": 91
+        },
+        "TOTAL": {
+          "precision": 0.7895,
+          "recall": 0.8065,
+          "f1": 0.7979,
+          "support": 93
+        }
+      }
+    }
+  ]
+}

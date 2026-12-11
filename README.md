@@ -65,3 +65,4 @@ The repository contains an exhaustive automated test suite covering all modules:
 cd multimodal-document-ai
 pytest tests/ -v
 ```
+

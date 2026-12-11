@@ -1,0 +1,54 @@
+{
+  "epoch": 9,
+  "val_macro_f1": 0.9113,
+  "dataset": "sroie",
+  "num_labels": 9,
+  "checkpoint_source": "microsoft/layoutlmv3-base",
+  "labels": [
+    "O",
+    "B-COMPANY",
+    "I-COMPANY",
+    "B-DATE",
+    "I-DATE",
+    "B-ADDRESS",
+    "I-ADDRESS",
+    "B-TOTAL",
+    "I-TOTAL"
+  ],
+  "label2id": {
+    "O": 0,
+    "B-COMPANY": 1,
+    "I-COMPANY": 2,
+    "B-DATE": 3,
+    "I-DATE": 4,
+    "B-ADDRESS": 5,
+    "I-ADDRESS": 6,
+    "B-TOTAL": 7,
+    "I-TOTAL": 8
+  },
+  "id2label": {
+    "0": "O",
+    "1": "B-COMPANY",
+    "2": "I-COMPANY",
+    "3": "B-DATE",
+    "4": "I-DATE",
+    "5": "B-ADDRESS",
+    "6": "I-ADDRESS",
+    "7": "B-TOTAL",
+    "8": "I-TOTAL"
+  },
+  "model_tag": "layout_aug",
+  "aug_config": {
+    "enable_layout_jitter": true,
+    "layout_jitter_prob": 0.6,
+    "layout_jitter_min": 0.02,
+    "layout_jitter_max": 0.08,
+    "enable_text_noise": false,
+    "text_noise_prob": 0.5,
+    "ocr_confusion_rate": 0.08,
+    "typo_rate": 0.04,
+    "token_mask_rate": 0.05,
+    "seed": 42
+  },
+  "best_val_macro_f1": 0.9113
+}

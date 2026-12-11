@@ -1,0 +1,44 @@
+{
+  "epoch": 9,
+  "val_macro_f1": 0.909,
+  "dataset": "sroie",
+  "num_labels": 9,
+  "checkpoint_source": "microsoft/layoutlmv3-base",
+  "labels": [
+    "O",
+    "B-COMPANY",
+    "I-COMPANY",
+    "B-DATE",
+    "I-DATE",
+    "B-ADDRESS",
+    "I-ADDRESS",
+    "B-TOTAL",
+    "I-TOTAL"
+  ],
+  "label2id": {
+    "O": 0,
+    "B-COMPANY": 1,
+    "I-COMPANY": 2,
+    "B-DATE": 3,
+    "I-DATE": 4,
+    "B-ADDRESS": 5,
+    "I-ADDRESS": 6,
+    "B-TOTAL": 7,
+    "I-TOTAL": 8
+  },
+  "id2label": {
+    "0": "O",
+    "1": "B-COMPANY",
+    "2": "I-COMPANY",
+    "3": "B-DATE",
+    "4": "I-DATE",
+    "5": "B-ADDRESS",
+    "6": "I-ADDRESS",
+    "7": "B-TOTAL",
+    "8": "I-TOTAL"
+  },
+  "experiment": "SROIE LayoutLMv3-base \u2014 Corrected BIO Preprocessing",
+  "best_epoch": 9,
+  "val_micro_f1": 0.9088,
+  "train_loss": 0.006242810939926975
+}
